@@ -5,7 +5,7 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class BookCorner {
+public class Scenario_one_BookCorner {
     public static void main(String[] args) {
 
         String categories[] = {"Fiction", "Nepali"};
