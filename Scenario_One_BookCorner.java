@@ -1,11 +1,11 @@
 
 /**
- * Write a description of class BookCorner here.
+ * Write a description of class Scenario_One_BookCorner here.
  *
  * @author (your name)
  * @version (a version number or a date)
  */
-public class Scenario_one_BookCorner {
+public class Scenario_One_BookCorner {
     public static void main(String[] args) {
 
         String categories[] = {"Fiction", "Nepali"};

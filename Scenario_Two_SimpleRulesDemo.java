@@ -1,6 +1,6 @@
 
 /**
- * Write a description of class SimpleRulesDemo here.
+ * Write a description of class Scenario_Two_SimpleRulesDemo here.
  *
  * @author (your name)
  * @version (a version number or a date)
